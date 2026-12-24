@@ -101,11 +101,18 @@ h1 {
   line-height: 1.45;
 }
 
+.masthead-links {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  flex: none;
+  width: min(100%, 394px);
+}
+
 .masthead-prize {
   display: block;
-  flex: none;
-  width: 224px;
-  max-width: 100%;
+  flex: 1;
+  min-width: 0;
   padding: .55rem .75rem;
   border: 1px solid #ffffff82;
   color: inherit;
@@ -115,6 +122,17 @@ h1 {
 .masthead-prize:hover { background: #ffffff16; }
 .masthead-prize:focus-visible { outline-offset: 2px; }
 .masthead-prize span { display: block; font-size: .875rem; }
+
+.masthead-rnta {
+  flex: 0 0 40%;
+  max-width: 156px;
+}
+
+.masthead-rnta img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 
 .site-nav { background: #222; }
 
